@@ -8,6 +8,8 @@
 
 **PhantomProbe-C6** is an embedded wireless RF security research probe engineered for the **Espressif ESP32-C6 RISC-V** SoC.
 
+Project page: https://cir0cuit.dev/phantomprobe-c6
+
 ---
 
 ### 💡 What does this actually do?
