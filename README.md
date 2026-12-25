@@ -1,9 +1,11 @@
 # PhantomProbe-C6: Wireless RF Security Research & Telemetry Hardware Probe
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.webp">
-  <img src="docs/hero-light.webp" alt="PhantomProbe-C6: Wi-Fi beacons, probe sniffing and BLE identities on an ESP32-C6, with telemetry over USB" width="100%">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.webp">
+    <img src="docs/hero-light.webp" alt="PhantomProbe-C6: Wi-Fi beacons, probe sniffing and BLE identities on an ESP32-C6, with telemetry over USB" width="100%">
+  </picture>
+</p>
 
 [![Platform: ESP-IDF](https://img.shields.io/badge/Platform-ESP--IDF%20v6.1-red.svg)](https://docs.espressif.com/projects/esp-idf/)
 [![Hardware: ESP32-C6 RISC-V](https://img.shields.io/badge/Hardware-ESP32--C6%20RISC--V%20160MHz-blue.svg)](https://www.espressif.com/en/products/socs/esp32-c6)
